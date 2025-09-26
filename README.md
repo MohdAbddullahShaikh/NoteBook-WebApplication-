@@ -32,6 +32,6 @@ This app allows users to create, view, update, and delete notes easily through a
 
 ### 1. Prerequisites
 - JDK 8 or higher
-- Apache Tomcat 9+
+- Apache Tomcat 9
 - MySQL 
 - Maven (optional, for dependency management)
